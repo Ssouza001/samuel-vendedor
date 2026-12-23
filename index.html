@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <title>Samuel Rangel Honda</title>
-<meta name="claude:search" content="Site de vendedor de motos Honda: vitrine com 30 modelos, foto, preço sugerido e botão de WhatsApp em cada um. A pessoa filtra por tipo de moto, abre os detalhes, escolhe consórcio, financiamento ou à vista e chama o vendedor com a mensagem pronta. Visual vermelho e branco, com zebra de pista e letras esportivas. Também: landing page, catálogo de motos, link da bio.">
+<meta name="claude:search" content="Site de vendedor de motos Honda: vitrine com 26 modelos, foto que muda conforme a cor, versões e botão de WhatsApp em cada um. A pessoa filtra por tipo de moto, escolhe a cor, consórcio, financiamento ou à vista e chama o vendedor com a mensagem pronta. Visual vermelho e branco, com zebra de pista e letras esportivas. Também: landing page, catálogo de motos, link da bio.">
 <meta name="description" content="Escolha sua Honda 0 km e fale direto com Samuel Rangel, da Moto Conquista, em Vitória da Conquista (BA).">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <meta name="theme-color" content="#cc0000">
@@ -43,8 +43,9 @@ header .b{min-height:44px;padding:8px 16px;font-size:16px}
 h1{font-size:clamp(60px,8.600vw,122px);line-height:.84}
 .hero p{font-size:clamp(18px,1.700vw,21px);max-width:32ch;margin:20px 0 26px}
 .cta{display:flex;flex-wrap:wrap;gap:12px}
-.pic{position:relative;aspect-ratio:1/1.08;max-width:620px;width:100%;justify-self:end}
-.pic .s{position:absolute;right:4%;top:0;width:74%;border-radius:50%;border:8px solid #fff}
+.hero p{font-size:clamp(18px,1.700vw,21px)}
+.pic{position:relative;aspect-ratio:1/.92;max-width:640px;width:100%;justify-self:end}
+.pic .s{position:absolute;right:9%;top:0;width:56%;border-radius:50%;border:7px solid #fff}
 .pic .m{position:absolute;left:-9%;bottom:0;width:108%;max-width:none;animation:in .9s cubic-bezier(.15,.8,.25,1) both}
 @keyframes in{from{transform:translateX(-60px)}}
 @media(max-width:760px){.hero .w{grid-template-columns:minmax(0,1fr);padding-top:26px;gap:22px}.pic{justify-self:center;max-width:460px}.hero .b{flex:1 1 150px;padding-inline:12px}h1{font-size:clamp(58px,18.500vw,104px)}}
@@ -65,24 +66,23 @@ h1{font-size:clamp(60px,8.600vw,122px);line-height:.84}
 .bar{position:sticky;top:64px;z-index:3;background:#fff;padding-block:10px;display:flex;gap:8px;overflow-x:auto;scrollbar-width:none;margin-inline:-16px;padding-inline:16px}
 .bar button{flex:none;min-height:46px;padding:0 18px;border-radius:6px;border:0;background:#f0eeee;color:var(--ink);font:600 16px "Sofia Sans",sans-serif;cursor:pointer}
 .bar button:hover{background:#dedada}.bar button[aria-pressed=true]{background:var(--ink);color:#fff}
-.ord{display:flex;align-items:center;gap:10px;font-weight:600}
 select,input{font:16px "Sofia Sans",sans-serif;min-height:48px;border:2px solid #8b8385;border-radius:6px;background:#fff;color:var(--ink);padding:8px 12px;max-width:100%}
 #g{display:grid;grid-template-columns:repeat(auto-fill,minmax(270px,1fr));gap:34px 22px;margin-top:18px}
 #g article{display:flex;flex-direction:column}
 #g .f{display:block;width:100%;padding:0;border:0;background:var(--tile);cursor:pointer;border-radius:8px;overflow:hidden}
 #g .f img{width:100%;height:auto;transition:transform .35s}#g .f:hover img{transform:scale(1.06)}
 #g h3{font-size:19px;line-height:1.2;margin-top:12px}
-#g .p{color:var(--mute);font-size:15px;margin:2px 0 12px}#g .p b{display:block;color:var(--red);font-size:22px;line-height:1.2}
+#g .k{margin:8px 0 14px;color:var(--mute);font-size:15px;line-height:1.35}.k span{display:block}.dots{display:flex;flex-wrap:wrap;margin:0 0 4px -7px}#g .dots button{width:38px;height:40px;padding:0;border:0;background:none;display:grid;place-items:center;cursor:pointer}.dots i{width:24px;height:24px;border-radius:50%;box-shadow:inset 0 0 0 1px #0005}.dots button:hover i{outline:2px solid #8b8385;outline-offset:2px}.dots button[aria-pressed=true] i{outline:3px solid var(--red);outline-offset:2px}
 #g .b{margin-top:auto;min-height:46px;padding:8px 10px;font-size:16px}
 #g .d{background:none;border:0;padding:0;min-height:44px;font:600 16px "Sofia Sans",sans-serif;text-decoration:underline;text-underline-offset:4px;cursor:pointer;color:var(--ink)}
 .nota{color:var(--mute);font-size:15px;margin-top:30px;max-width:80ch}
-@media(max-width:600px){#g{grid-template-columns:repeat(2,minmax(0,1fr));gap:28px 12px}#g h3{font-size:17px}#g .p b{font-size:19px}#g .b svg{width:19px}}
+@media(max-width:600px){#g{grid-template-columns:repeat(2,minmax(0,1fr));gap:28px 12px}#g h3{font-size:17px}#g .b svg{width:19px}}
 </style>
 <section class="cat w" id="motos">
-<div class="t"><h2>Escolha sua moto</h2><label class="ord" for="ord">Ordenar <select id="ord"><option value="">por linha</option><option value="1">menor preço</option><option value="-1">maior preço</option></select></label></div>
+<div class="t"><h2>Escolha sua moto</h2></div>
 <div class="bar" id="bar" role="group" aria-label="Filtrar por tipo"></div>
 <div id="g" aria-live="polite"></div>
-<p class="nota">Preços públicos sugeridos pela Honda, “a partir de”, sem frete, consultados em honda.com.br em 22/12/2026. As fotos são ilustrativas: cor e versão podem ser diferentes da opção mais barata. Confirme valor e disponibilidade comigo.</p>
+<p class="nota">Cores e versões consultadas no site da Honda em 23/12/2026. Toque em uma cor para ver a moto nela. As fotos são ilustrativas. Me chame para confirmar valor, cor e disponibilidade.</p>
 </section>
 
 <style>
@@ -131,80 +131,86 @@ footer b{color:#fff;font-size:18px}footer nav{display:flex;flex-wrap:wrap;gap:4p
 <div class="im"><img src="img/transalp-cut.webp" width="729" height="444" loading="lazy" alt="Honda XL750 Transalp branca, azul e vermelha"></div>
 </div></section>
 </main>
-<footer><div class="w"><b>Desacelere. Seu bem maior é a vida.</b>
-<nav aria-label="Links"><a data-wa="Oi, Samuel! Vim pelo seu site.">WhatsApp +55 77 8872-5295</a><a href="https://www.instagram.com/samuel.motoconquista" target="_blank" rel="noopener">Instagram</a><a href="https://www.consorcionacionalhonda.com.br/" target="_blank" rel="noopener">Consórcio Honda</a><a href="https://www.bancohonda.com.br/" target="_blank" rel="noopener">Banco Honda</a><a href="https://www.honda.com.br/motos" target="_blank" rel="noopener">Honda Motos</a></nav>
+<footer><div class="w"><b>Venha conquistar a sua verdadeira liberdade.</b>
+<nav aria-label="Links"><a data-wa="Oi, Samuel! Vim pelo seu site.">WhatsApp +55 77 8872-5295</a><a href="https://www.instagram.com/samuel.motoconquista" target="_blank" rel="noopener">Instagram</a></nav>
 <p>Página pessoal de Samuel Rangel, da concessionária Moto Conquista. Não é o site oficial da Honda. Marcas, modelos e fotos das motos pertencem à Honda.</p></div></footer>
 
 <style>
 dialog{border:0;padding:0;width:min(780px,100% - 24px);max-height:calc(100% - 24px);border-radius:12px;color:var(--ink);background:#fff}
 dialog::backdrop{background:#120507c9}
 dialog .x{position:absolute;right:12px;top:12px;width:46px;height:46px;border-radius:50%;border:0;background:#fff;color:var(--ink);font:600 26px/1 "Sofia Sans",sans-serif;cursor:pointer;z-index:1}
-dialog>img{width:100%;height:auto;background:var(--tile)}
+dialog>img{width:100%;height:auto;max-height:36vh;object-fit:contain;background:var(--tile)}
 dialog .c{padding:clamp(18px,3vw,30px)}dialog h2{font-size:clamp(40px,7vw,60px)}
-dialog .p{margin:8px 0 20px;color:var(--mute)}dialog .p b{color:var(--red);font-size:26px}
+dialog .v{margin:18px 0 0}dialog .v h3{font-size:17px;margin-bottom:8px}dialog .q{margin-top:24px}
+.sw{display:inline-flex;align-items:center;gap:9px;min-height:46px;padding:6px 14px 6px 8px;border-radius:6px;border:2px solid #cfc9ca;background:#fff;color:var(--ink);font:600 16px "Sofia Sans",sans-serif;cursor:pointer;text-align:left}.sw i{width:28px;height:28px;border-radius:50%;flex:none;box-shadow:inset 0 0 0 1px #0005}.sw:hover{border-color:var(--ink)}.sw[aria-pressed=true]{border-color:var(--red);box-shadow:inset 0 0 0 1px var(--red)}
 dialog .q{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}dialog .q .b{padding-inline:10px}dialog .q :first-child{grid-column:1/-1}
-dialog .l{display:flex;flex-wrap:wrap;gap:4px 24px;margin-top:12px}dialog .l a{padding:12px 0;font-weight:600}
 </style>
 <dialog id="dlg" aria-labelledby="dn"></dialog>
 
 <script>
 {
-/* EDITE AQUI: número, modelos e preços. id = nome da foto em img/ */
+/* EDITE AQUI: número e modelos. [foto em img/, nome, tipo, {versão:"cor #tom foto|cor #tom foto"}] (sem foto = usa a principal) */
 const FONE='557788725295';
-const H='https://www.honda.com.br/motos/';
-const T=['Dia a dia','Scooter','Naked','Trail e aventura','Off road','Sport e touring'];
+const T=['Dia a dia','Scooter','Naked','Trail e aventura'];
 const M=[
-['pop','Pop 110i ES',0,10588,'street/city/pop110i-es'],
-['biz','Biz 125',0,13505,'street/city/biz125'],
-['kuromi','Biz Kuromi',0,17990,'street/city/biz-kuromi'],
-['start','CG 160 Start',0,17778,'street/city/cg160-start'],
-['fan','CG 160 Fan',0,19449,'street/city/cg160-fan'],
-['titan','CG 160 Titan',0,21098,'street/city/cg160-titan'],
-['cargo','CG 160 Cargo',0,18390,'street/city/cg160-cargo'],
-['cg50','CG 50 Anos',0,21270,'street/city/cg-50-anos'],
-['elite','Elite 125',1,14440,'street/scooter/elite-125'],
-['pcx','PCX',1,19080,'street/scooter/pcx'],
-['adv','Honda ADV',1,26030,'adventure/scooter/honda-adv'],
-['xadv','X-ADV',1,93500,'adventure/scooter/x-adv'],
-['twister','CB300F Twister',2,26880,'street/naked/cb300f-twister'],
-['hornet500','CB500 Hornet',2,43470,'street/naked/cb500-hornet'],
-['cb650r','CB650R E-Clutch',2,59560,'street/naked/cb650r'],
-['hornet750','CB750 Hornet',2,53694,'street/naked/hornet-750'],
-['hornet1000','CB1000 Hornet',2,68800,'street/naked/cb1000-hornet'],
-['bros','NXR 160 Bros',3,22830,'adventure/trail/nxr160-bros'],
-['xre190','XRE 190',3,25048,'adventure/trail/xre190'],
-['sahara','XRE 300 Sahara',3,31855,'adventure/trail/sahara-300'],
-['tornado','XR 300L Tornado',3,31700,'adventure/trail/xr-300l-tornado'],
-['tornadose','Tornado Special Edition',3,31540,'adventure/trail/xr300l-tornado-special-edition'],
-['nx500','NX500',3,46260,'adventure/crossover/nx500'],
-['nc750x','NC 750X',3,57190,'adventure/crossover/nc750x'],
-['transalp','XL750 Transalp',3,66200,'adventure/big-trail/xl750-transalp'],
-['africa','CRF 1100L Africa Twin',3,86360,'adventure/big-trail/crf1100l-africa-twin'],
-['crf300f','CRF 300F',4,25000,'off-road/crf-300f'],
-['trx420','TRX 420 FM 4x4',4,56260,'off-road/trx-420-fourtrax'],
-['fireblade','CBR1000RR-R Fireblade SP',5,189174,'sport/cbr1000rr-r-fireblade-sp'],
-['goldwing','GL1800 Gold Wing Tour',5,304450,'touring/gl-1800-gold-wing-tour']
+['pop','Pop 110i ES',0,{"": "Vermelho #EF000F pop-1|Branco #EDEFF3 pop-2|Azul #1B2E5E"}],
+['biz','Biz 125',0,{"EX": "Branco Perolizado #EBE6DA biz-1|Vermelho Metálico #99131C biz-2|Azul Escuro Perolizado #01335B biz-3|Cinza Perolizado #707070", "ES": "Cinza Metálico #484848 biz-4|Branco #EDEFF3 biz-5"}],
+['kuromi','Biz Kuromi',0,{"": "Roxo Fosco #4B0082"}],
+['start','CG 160 Start',0,{"": "Preto #000000 start-1|Vermelho #CF181D start-2|Prata Metálico #979799"}],
+['fan','CG 160 Fan',0,{"": "Vermelho Sólido #CF181D fan-1|Cinza Metálico #414246 fan-2|Cinza Perolizado #707070"}],
+['titan','CG 160 Titan',0,{"": "Cinza Metálico #484848 titan-1|Vermelho #CF181D titan-2|Azul Perolizado #161B50"}],
+['cargo','CG 160 Cargo',0,{"": "Branco #D8DAE2"}],
+['cg50','CG 50 Anos',0,{"": "Vermelho Metálico #D41927"}],
+['elite','Elite 125',1,{"": "Cinza Perolizado #707070 elite-1|Cinza Metálico #484848 elite-2|Vermelho Metálico #99131C elite-3|Roxo Fosco #4B0082"}],
+['pcx','PCX',1,{"DLX ABS": "Preto Metálico #0C0C0C", "ABS": "Azul Perolizado #181C74 pcx-1", "CBS": "Branco Perolizado #DCE2E7 pcx-2"}],
+['adv','Honda ADV',1,{"": "Prata Metálico #ABAAAF adv-1|Vermelho Perolizado #ED1932"}],
+['xadv','X-ADV',1,{"": "Preto #000000 xadv-1|Branco Perolizado #F6F6F6"}],
+['twister','CB300F Twister',2,{"S": "Azul Metálico #38496C", "ABS": "Preto Metálico #191919 twister-1|Vermelho Metálico #9B051B twister-2"}],
+['hornet500','CB500 Hornet',2,{"": "Preto Perolizado #121115 hornet500-1|Prata Metálico #ABAAAF hornet500-2|Vermelho #FF0000"}],
+['cb650r','CB650R E-Clutch',2,{"": "Cinza Metálico #283747 cb650r-1|Vermelho #FF0000 cb650r-2|Azul Perolizado #161B50"}],
+['hornet750','CB750 Hornet',2,{"": "Preto Fosco #000000 hornet750-1|Branco Perolizado #F6F6F6"}],
+['hornet1000','CB1000 Hornet',2,{"SP": "Preto #000000", "ABS": "Branco Perolizado #F6F6F6 hornet1000-1|Vermelho #FE083B hornet1000-2"}],
+['bros','NXR 160 Bros',3,{"ABS": "Vermelho #EF000F bros-1|Verde #838D6C", "CBS": "Preto #000000 bros-2|Vermelho #EF000F bros-3"}],
+['xre190','XRE 190',3,{"Adventure": "Bege Metálico #FFFDD0", "Standard": "Preto Metálico #191919 xre190-1|Vermelho #FF0000 xre190-2"}],
+['sahara','XRE 300 Sahara',3,{"Adventure": "Branco #D8DAE2", "Rally": "Vermelho #FF0000 sahara-1", "Standard": "Cinza Perolizado #707070 sahara-2"}],
+['tornado','XR 300L Tornado',3,{"": "Preto #000000 tornado-1|Vermelho #EF000F"}],
+['tornadose','Tornado Special Edition',3,{"": "Vermelho #EF000F"}],
+['nx500','NX500',3,{"": "Preto Perolizado #121115 nx500-1|Prata Metálico #ABAAAF nx500-2|Vermelho #FF0000"}],
+['nc750x','NC 750X',3,{"DCT": "Azul Metálico #38496C nc750x-1|Vermelho Perolizado #ED1932", "MT": "Azul Metálico #38496C nc750x-1|Vermelho Perolizado #ED1932"}],
+['transalp','XL750 Transalp',3,{"": "Preto #000000 transalp-1|Branco #EDEFF3"}],
+['africa','CRF 1100L Africa Twin',3,{"Adventure Sports DCT ES": "Cinza Fosco #484848 africa-1|Branco Perolizado #F6F6F6", "DCT ES": "Vermelho #FE083B africa-2", "MT": "Vermelho #BC161A africa-3"}]
 ];
 const $=i=>document.getElementById(i);
 const wa=t=>`https://wa.me/${FONE}?text=${encodeURIComponent(t)}`;
-const rs=v=>'R$ '+String(v).replace(/\B(?=(\d{3})+$)/g,'.');
+const cs=(i,v)=>Object.entries(v).flatMap(([k,t])=>t.split('|').map(c=>{const[,n,h,f]=c.match(/^(.+) (#\w{6})(?: (\S+))?$/);return{v:k,n,h,f:f||i}}));
+const nome=(n,x,ver)=>x?`${n}${ver&&x.v?' '+x.v:''} na cor ${x.n}`:n;
+const lista=a=>a.length<2?a[0]:a.slice(0,-1).join(', ')+' e '+a.at(-1);
 const ic='<svg aria-hidden="true"><use href="#wa"/></svg>';
 const att='target="_blank" rel="noopener"';
 document.querySelectorAll('[data-wa]').forEach(a=>{a.href=wa(a.dataset.wa);a.target='_blank';a.rel='noopener'});
 let tipo=-1;
 const draw=()=>{
-  const o=+$('ord').value,l=M.filter(m=>tipo<0||m[2]===tipo);
-  if(o)l.sort((a,b)=>o*(a[3]-b[3]));
-  $('g').innerHTML=l.map(([i,n,t,p])=>`<article><button class="f" data-i="${i}" aria-label="Ver detalhes da ${n}"><img src="img/${i}.webp" width="780" height="488" alt="Honda ${n}"></button><h3>${n}</h3><p class="p">A partir de<b>${rs(p)}</b></p><a class="b g" href="${wa(`Oi, Samuel! Vi a ${n} no seu site e quero saber mais.`)}" ${att}>${ic}Eu quero</a><button class="d" data-i="${i}">Detalhes</button></article>`).join('');
+  const l=M.filter(m=>tipo<0||m[2]===tipo);
+  $('g').innerHTML=l.map(([i,n,t,v])=>{const c=cs(i,v),w=lista([...new Set(c.map(x=>x.n.split(' ')[0].toLowerCase()))]),h=c.map((x,k)=>k).filter(k=>c.findIndex(y=>y.h===c[k].h)===k);return `<article><button class="f" data-i="${i}" aria-label="Ver cores da ${n}"><img src="img/${i}.webp" width="780" height="488" alt="Honda ${n}"></button><h3>${n}</h3><div class="k"><div class="dots">${h.map(k=>`<button data-c="${k}" data-m="${i}" aria-pressed="false" aria-label="${n} ${c[k].n}"><i style="background:${c[k].h}"></i></button>`).join('')}</div><span>${w[0].toUpperCase()+w.slice(1)}</span></div><a class="b g" href="${wa(`Oi, Samuel! Vi a ${n} no seu site e quero saber mais.`)}" ${att}>${ic}Eu quero</a><button class="d" data-i="${i}">Ver cores</button></article>`}).join('');
   $('bar').innerHTML=['Todas',...T].map((x,k)=>`<button aria-pressed="${k-1===tipo}" data-t="${k-1}">${x}</button>`).join('');
 };
 $('bar').onclick=e=>{const b=e.target.closest('button');if(!b)return;const s=$('bar').scrollLeft;tipo=+b.dataset.t;draw();$('bar').scrollLeft=s;$('bar').children[tipo+1].focus({preventScroll:true});if($('g').getBoundingClientRect().top<60)$('motos').scrollIntoView()};
-$('ord').onchange=draw;
 const dlg=$('dlg');
-const abre=i=>{const m=M.find(x=>x[0]===i);if(!m)return;const[,n,t,p,u]=m;
-  dlg.innerHTML=`<button class="x" aria-label="Fechar">×</button><img src="img/${i}.webp" width="780" height="488" alt="Honda ${n}"><div class="c"><h2 id="dn">${n}</h2><p class="p">${T[t]}. A partir de <b>${rs(p)}</b></p><div class="q"><a class="b g" href="${wa(`Oi, Samuel! Quero a ${n}. Tem disponível?`)}" ${att}>${ic}Quero essa moto</a><a class="b" href="${wa(`Oi, Samuel! Quero ver os planos de consórcio da ${n}.`)}" ${att}>Consórcio</a><a class="b" href="${wa(`Oi, Samuel! Quero simular o financiamento da ${n}.`)}" ${att}>Financiamento</a></div><div class="l"><a href="${H+u}" ${att}>Ficha técnica e cores no site da Honda</a></div></div>`;
-  if(!dlg.open)dlg.showModal()};
-$('g').onclick=e=>{const b=e.target.closest('button');if(b){history.replaceState(null,'','#'+b.dataset.i);abre(b.dataset.i)}};
+const abre=(i,s0=-1)=>{const m=M.find(x=>x[0]===i);if(!m)return;const[,n,,v]=m,c=cs(i,v);let k=0;
+  dlg.innerHTML=`<button class="x" aria-label="Fechar">×</button><img src="img/${i}.webp" width="780" height="488" alt="Honda ${n}"><div class="c"><h2 id="dn">${n}</h2>${Object.entries(v).map(([ve,t])=>`<div class="v"><h3>${ve?'Cores da versão '+ve:'Cores'}</h3><div class="r">${t.split('|').map(()=>{const x=c[k];return`<button type="button" class="sw" data-k="${k++}" aria-pressed="false"><i style="background:${x.h}"></i>${x.n}</button>`}).join('')}</div></div>`).join('')}<div class="q"><a class="b g" ${att}>${ic}<span></span></a><a class="b" ${att}>Consórcio</a><a class="b" ${att}>Financiamento</a></div></div>`;
+  const A=dlg.querySelectorAll('.q a'),liga=s=>{const x=c[s],q=nome(n,x,1),f=dlg.querySelector('img');f.src=`img/${x?x.f:i}.webp`;f.alt=`Honda ${n}${x?' '+x.n:''}`;
+    A[0].href=wa(`Oi, Samuel! Quero a ${q}. Tem disponível?`);A[1].href=wa(`Oi, Samuel! Quero ver os planos de consórcio da ${q}.`);A[2].href=wa(`Oi, Samuel! Quero simular o financiamento da ${q}.`);
+    A[0].lastChild.textContent=x?'Quero nessa cor':'Quero essa moto';
+    dlg.querySelectorAll('.sw').forEach(b=>b.setAttribute('aria-pressed',+b.dataset.k===s))};
+  liga(s0);dlg.querySelectorAll('.sw').forEach(b=>b.onclick=()=>liga(b.getAttribute('aria-pressed')==='true'?-1:+b.dataset.k));
+  if(!dlg.open)dlg.showModal();dlg.scrollTop=0};
+$('g').onclick=e=>{const b=e.target.closest('button');if(!b)return;
+  const a=b.closest('article');
+  if(!b.dataset.c){history.replaceState(null,'','#'+b.dataset.i);return abre(b.dataset.i,+(a.dataset.c??-1))}
+  const m=M.find(x=>x[0]===b.dataset.m),c=cs(m[0],m[3]),x=c[b.dataset.c],so=c.filter(y=>y.h===x.h).length<2;
+  a.dataset.c=b.dataset.c;a.querySelectorAll('.dots button').forEach(y=>y.setAttribute('aria-pressed',y===b));
+  const f=a.querySelector('.f img');f.src=`img/${x.f}.webp`;f.alt=`Honda ${m[1]} ${x.n}`;a.querySelector('.k span').textContent=x.n+(so&&x.v?`, versão ${x.v}`:'');
+  a.querySelector('.b').href=wa(`Oi, Samuel! Vi a ${nome(m[1],x,so)} no seu site e quero saber mais.`)};
 dlg.onclick=e=>{if(e.target===dlg||e.target.closest('.x'))dlg.close()};
 dlg.onclose=()=>{if(M.some(m=>'#'+m[0]===location.hash))history.replaceState(null,'','#motos')};
 const rota=()=>abre(location.hash.slice(1));
