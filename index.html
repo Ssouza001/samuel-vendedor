@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <title>Samuel Rangel Honda</title>
-<meta name="claude:search" content="Site de vendedor de motos Honda: vitrine com 26 modelos, foto que muda conforme a cor, versões e botão de WhatsApp em cada um. A pessoa filtra por tipo de moto, escolhe a cor, consórcio, financiamento ou à vista e chama o vendedor com a mensagem pronta. Visual vermelho e branco, com zebra de pista e letras esportivas. Também: landing page, catálogo de motos, link da bio.">
+<meta name="claude:search" content="Site de vendedor de motos Honda: vitrine com 17 modelos, foto que muda conforme a cor, versões e botão de WhatsApp em cada um. A pessoa filtra por tipo de moto, escolhe a cor, consórcio, financiamento ou à vista e chama o vendedor com a mensagem pronta. Visual vermelho e branco, com zebra de pista e letras esportivas. Também: landing page, catálogo de motos, link da bio.">
 <meta name="description" content="Escolha sua Honda 0 km e fale direto com Samuel Rangel, da Moto Conquista, em Vitória da Conquista (BA).">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <meta name="theme-color" content="#cc0000">
@@ -117,8 +117,7 @@ output{display:block;background:#e2f6d9;border-radius:10px 10px 2px 10px;padding
 .loja{background:var(--ink);color:#fff;overflow:hidden}
 .loja .w{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.100fr);gap:32px;align-items:center;padding-block:clamp(48px,6vw,84px)}
 .loja address{font-style:normal;font-size:20px;margin:22px 0 26px}
-.loja .im{background:var(--red);border-radius:10px;padding:26px 0 8px}
-.loja .im img{width:108%;max-width:none;margin-left:-4%}
+.loja .im{border-radius:10px;overflow:hidden}.loja .im img{width:100%}
 footer{background:var(--ink);color:#d2cccd;font-size:15px;padding-bottom:34px}
 footer .w{border-top:1px solid #4b4446;padding-top:26px;display:grid;gap:14px}
 footer b{color:#fff;font-size:18px}footer nav{display:flex;flex-wrap:wrap;gap:4px 24px}footer nav a{padding:10px 0}
@@ -128,7 +127,7 @@ footer b{color:#fff;font-size:18px}footer nav{display:flex;flex-wrap:wrap;gap:4p
 <div><h2>Venha ver de perto</h2>
 <address><b>Moto Conquista Honda</b><br>Avenida Bartolomeu de Gusmão, 600, Jurema<br>Vitória da Conquista, BA, 45023-000</address>
 <div class="cta"><a class="b" href="https://www.google.com/maps/search/?api=1&query=Moto+Conquista+Honda+Avenida+Bartolomeu+de+Gusm%C3%A3o+600+Vit%C3%B3ria+da+Conquista+BA" target="_blank" rel="noopener">Abrir no mapa</a><a class="b o" data-wa="Oi, Samuel! Quero passar na loja para ver uma moto. Qual o melhor horário?">Combinar visita</a></div></div>
-<div class="im"><img src="img/transalp-cut.webp" width="729" height="444" loading="lazy" alt="Honda XL750 Transalp branca, azul e vermelha"></div>
+<div class="im"><img src="img/sahara.webp" width="780" height="488" loading="lazy" alt="Honda XRE 300 Sahara branca, azul e vermelha"></div>
 </div></section>
 </main>
 <footer><div class="w"><b>Venha conquistar a sua verdadeira liberdade.</b>
@@ -151,7 +150,7 @@ dialog .q{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}di
 {
 /* EDITE AQUI: número e modelos. [foto em img/, nome, tipo, {versão:"cor #tom foto|cor #tom foto"}] (sem foto = usa a principal) */
 const FONE='557788725295';
-const T=['Dia a dia','Scooter','Naked','Trail e aventura'];
+const T=['Dia a dia','Scooter','Trail e aventura'];
 const M=[
 ['pop','Pop 110i ES',0,{"": "Vermelho #EF000F pop-1|Branco #EDEFF3 pop-2|Azul #1B2E5E"}],
 ['biz','Biz 125',0,{"EX": "Branco Perolizado #EBE6DA biz-1|Vermelho Metálico #99131C biz-2|Azul Escuro Perolizado #01335B biz-3|Cinza Perolizado #707070", "ES": "Cinza Metálico #484848 biz-4|Branco #EDEFF3 biz-5"}],
@@ -164,21 +163,12 @@ const M=[
 ['elite','Elite 125',1,{"": "Cinza Perolizado #707070 elite-1|Cinza Metálico #484848 elite-2|Vermelho Metálico #99131C elite-3|Roxo Fosco #4B0082"}],
 ['pcx','PCX',1,{"DLX ABS": "Preto Metálico #0C0C0C", "ABS": "Azul Perolizado #181C74 pcx-1", "CBS": "Branco Perolizado #DCE2E7 pcx-2"}],
 ['adv','Honda ADV',1,{"": "Prata Metálico #ABAAAF adv-1|Vermelho Perolizado #ED1932"}],
-['xadv','X-ADV',1,{"": "Preto #000000 xadv-1|Branco Perolizado #F6F6F6"}],
-['twister','CB300F Twister',2,{"S": "Azul Metálico #38496C", "ABS": "Preto Metálico #191919 twister-1|Vermelho Metálico #9B051B twister-2"}],
-['hornet500','CB500 Hornet',2,{"": "Preto Perolizado #121115 hornet500-1|Prata Metálico #ABAAAF hornet500-2|Vermelho #FF0000"}],
-['cb650r','CB650R E-Clutch',2,{"": "Cinza Metálico #283747 cb650r-1|Vermelho #FF0000 cb650r-2|Azul Perolizado #161B50"}],
-['hornet750','CB750 Hornet',2,{"": "Preto Fosco #000000 hornet750-1|Branco Perolizado #F6F6F6"}],
-['hornet1000','CB1000 Hornet',2,{"SP": "Preto #000000", "ABS": "Branco Perolizado #F6F6F6 hornet1000-1|Vermelho #FE083B hornet1000-2"}],
-['bros','NXR 160 Bros',3,{"ABS": "Vermelho #EF000F bros-1|Verde #838D6C", "CBS": "Preto #000000 bros-2|Vermelho #EF000F bros-3"}],
-['xre190','XRE 190',3,{"Adventure": "Bege Metálico #FFFDD0", "Standard": "Preto Metálico #191919 xre190-1|Vermelho #FF0000 xre190-2"}],
-['sahara','XRE 300 Sahara',3,{"Adventure": "Branco #D8DAE2", "Rally": "Vermelho #FF0000 sahara-1", "Standard": "Cinza Perolizado #707070 sahara-2"}],
-['tornado','XR 300L Tornado',3,{"": "Preto #000000 tornado-1|Vermelho #EF000F"}],
-['tornadose','Tornado Special Edition',3,{"": "Vermelho #EF000F"}],
-['nx500','NX500',3,{"": "Preto Perolizado #121115 nx500-1|Prata Metálico #ABAAAF nx500-2|Vermelho #FF0000"}],
-['nc750x','NC 750X',3,{"DCT": "Azul Metálico #38496C nc750x-1|Vermelho Perolizado #ED1932", "MT": "Azul Metálico #38496C nc750x-1|Vermelho Perolizado #ED1932"}],
-['transalp','XL750 Transalp',3,{"": "Preto #000000 transalp-1|Branco #EDEFF3"}],
-['africa','CRF 1100L Africa Twin',3,{"Adventure Sports DCT ES": "Cinza Fosco #484848 africa-1|Branco Perolizado #F6F6F6", "DCT ES": "Vermelho #FE083B africa-2", "MT": "Vermelho #BC161A africa-3"}]
+['twister','CB300F Twister',0,{"S": "Azul Metálico #38496C", "ABS": "Preto Metálico #191919 twister-1|Vermelho Metálico #9B051B twister-2"}],
+['bros','NXR 160 Bros',2,{"ABS": "Vermelho #EF000F bros-1|Verde #838D6C", "CBS": "Preto #000000 bros-2|Vermelho #EF000F bros-3"}],
+['xre190','XRE 190',2,{"Adventure": "Bege Metálico #FFFDD0", "Standard": "Preto Metálico #191919 xre190-1|Vermelho #FF0000 xre190-2"}],
+['sahara','XRE 300 Sahara',2,{"Adventure": "Branco #D8DAE2", "Rally": "Vermelho #FF0000 sahara-1", "Standard": "Cinza Perolizado #707070 sahara-2"}],
+['tornado','XR 300L Tornado',2,{"": "Preto #000000 tornado-1|Vermelho #EF000F"}],
+['tornadose','Tornado Special Edition',2,{"": "Vermelho #EF000F"}]
 ];
 const $=i=>document.getElementById(i);
 const wa=t=>`https://wa.me/${FONE}?text=${encodeURIComponent(t)}`;
